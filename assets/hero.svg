@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="190" viewBox="0 0 820 190" fill="none">
   <rect width="820" height="190" rx="16" fill="#F7F3EA" stroke="#E5DEC9" stroke-width="1.5" />
-  <text x="36" y="64" fill="#18181B" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="34" font-weight="700" letter-spacing="-0.5">
+  <text x="36" y="64" fill="#18181B" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="34" font-style="italic" font-weight="700" letter-spacing="-0.5">
     Deshraj Verma
   </text>
-  <text x="38" y="96" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">
-    Full-Stack Engineer  ·  RAG &amp; AI Systems  ·  Open Source
+  <text x="38" y="98" fill="#3F3F46" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="16" font-style="italic" font-weight="700">
+    𝑭𝒖𝒍𝒍-𝑺𝒕𝒂𝒄𝒌 𝑬𝒏𝒈𝒊𝒏𝒆𝒆𝒓 · 𝑹𝑨𝑮 &amp; 𝑨𝑰 𝑺𝒚𝒔𝒕𝒆𝒎𝒔
   </text>
-  <text x="38" y="136" fill="#3F3F46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
-    B.Tech CSE (AI &amp; ML) @ IILM  ·  Ex-Intern @ Vserv  ·  462 Contributions
+  <text x="38" y="134" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    B.Tech CSE (AI &amp; ML) @ IILM  ·  Ex-Intern @ Vserv  ·  463 Contributions
   </text>
-  <rect x="38" y="152" width="132" height="22" rx="11" fill="#18181B" />
-  <text x="104" y="167" text-anchor="middle" fill="#F7F3EA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+  <rect x="38" y="150" width="132" height="22" rx="11" fill="#18181B" />
+  <text x="104" y="165" text-anchor="middle" fill="#F7F3EA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
     Greater Noida, IN
   </text>
 </svg>
