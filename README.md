@@ -78,6 +78,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=deshrajvermay9517-png&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deshrajvermay9517-png&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://streak-stats.demolab.com?user=deshrajvermay9517-png&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deshrajvermay9517-png&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deshrajvermay9517-png&theme=tokyonight" alt="Top Languages" />
 </div>
